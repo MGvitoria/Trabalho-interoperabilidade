@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package academico;
+
+service Academico {
+  rpc ObterHistorico (HistoricoRequest) returns (Historico);
+}
+
+message HistoricoRequest { string cpf = 1; }
+
+message Item {
+  string disciplina = 1;
+  string conceito = 2;
+}
+
+message Historico { repeated Item historico = 1; }

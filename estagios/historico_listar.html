@@ -1,0 +1,18 @@
+		{% extends "layout.html" %}
+		{% block conteudo %}
+		<h2>Histórico Acadêmico</h2>
+		<table border="1">
+			<tr>
+				<th> Nome       </th>
+				<th> Disciplina </th>
+				<th> Conceito   </th>
+			</tr>
+			{% for tupla in resultado %}
+				<tr>
+					<td> {{tupla[0]}} </td>
+					<td> {{tupla[1]}} </td>
+					<td> {{tupla[2]}} </td>
+				</tr>
+			{% endfor %}
+		</table>
+		{% endblock %}
